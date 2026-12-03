@@ -24,6 +24,7 @@ My LeetCode solutions in Java, organized by problem and DSA pattern. This reposi
 | [0200-number-of-islands](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0213-house-robber-ii) |
 | [0229-majority-element-ii](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0229-majority-element-ii) |
+| [0321-create-maximum-number](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0321-create-maximum-number) |
 | [0322-coin-change](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0322-coin-change) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -163,6 +164,7 @@ My LeetCode solutions in Java, organized by problem and DSA pattern. This reposi
 | [0020-valid-parentheses](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
 | [0234-palindrome-linked-list](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
+| [0321-create-maximum-number](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0321-create-maximum-number) |
 | [0678-valid-parenthesis-string](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -195,6 +197,7 @@ My LeetCode solutions in Java, organized by problem and DSA pattern. This reposi
 | [0075-sort-colors](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0234-palindrome-linked-list](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
+| [0321-create-maximum-number](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0321-create-maximum-number) |
 | [0647-palindromic-substrings](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0647-palindromic-substrings) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
@@ -420,6 +423,7 @@ My LeetCode solutions in Java, organized by problem and DSA pattern. This reposi
 ## Greedy
 |  |
 | ------- |
+| [0321-create-maximum-number](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0321-create-maximum-number) |
 | [0678-valid-parenthesis-string](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0976-largest-perimeter-triangle](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0976-largest-perimeter-triangle) |
@@ -598,6 +602,7 @@ My LeetCode solutions in Java, organized by problem and DSA pattern. This reposi
 ## Monotonic Stack
 |  |
 | ------- |
+| [0321-create-maximum-number](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0321-create-maximum-number) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Queue
 |  |
