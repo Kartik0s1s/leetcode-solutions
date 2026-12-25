@@ -269,6 +269,7 @@ My LeetCode solutions in Java, organized by problem and DSA pattern. This reposi
 | [0210-course-schedule-ii](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0733-flood-fill) |
 | [0797-all-paths-from-source-to-target](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0797-all-paths-from-source-to-target) |
@@ -295,6 +296,7 @@ My LeetCode solutions in Java, organized by problem and DSA pattern. This reposi
 | [0322-coin-change](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0322-coin-change) |
 | [0542-01-matrix](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0733-flood-fill) |
 | [0797-all-paths-from-source-to-target](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0797-all-paths-from-source-to-target) |
@@ -380,6 +382,7 @@ My LeetCode solutions in Java, organized by problem and DSA pattern. This reposi
 | [0319-bulb-switcher](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0836-rectangle-overlap) |
 | [0976-largest-perimeter-triangle](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0976-largest-perimeter-triangle) |
 | [1201-ugly-number-iii](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/1201-ugly-number-iii) |
@@ -560,6 +563,7 @@ My LeetCode solutions in Java, organized by problem and DSA pattern. This reposi
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Kartik0s1s/leetcode-solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
